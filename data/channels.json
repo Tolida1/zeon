@@ -87,6 +87,19 @@
       "active": true
     },
     {
+      "id": "ba551862-9a99-43a5-9fe2-ceb8b2b9c5c1",
+      "name": "beIN SPORTS 5",
+      "slug": "player-b5",
+      "logoUrl": "/assets/bein-sports.svg",
+      "description": "Canlı TV · HD",
+      "sports": [
+        "football",
+        "basketball"
+      ],
+      "sortOrder": 22,
+      "active": true
+    },
+    {
       "id": "d784c9f0-76b2-44b2-8eaf-0e6a631e9c58",
       "name": "beIN SPORTS MAX 1",
       "slug": "player-b1max",

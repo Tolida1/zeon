@@ -2,36 +2,36 @@
   "data": {
     "matches": [
       {
-        "id": "2564c20a-8b7b-4c51-bf91-81a35054766d",
-        "slug": "mk-46b67f30c681c3a7c79c4d30",
+        "id": "1601c885-39b3-4392-8207-8cd1eb5cda44",
+        "slug": "mk-6d06f19bca9aa7b73bb6eeb3",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Trendyol Süper Lig",
+        "shortLeague": "Trendyol Süper Lig",
+        "country": "Türkiye",
         "home": {
-          "id": "d42535f1-6b09-4e97-997c-2d2df252479d",
-          "name": "Shakhtar",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/cf8plcmeniaen0fc5emyb5j93"
+          "id": "8d0648ed-0afa-4030-ad46-5d5b303ba648",
+          "name": "Eyüpspor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/bmgtxgipsznlb1j20zwjti3xh"
         },
         "away": {
-          "id": "6dc5a05b-baa0-418d-aef9-ada02028c0db",
-          "name": "Fenerbahçe",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/8lroq0cbhdxj8124qtxwrhvmm"
+          "id": "176cb5e4-2427-47c5-814a-27562bc1e310",
+          "name": "Başakşehir",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/47njg6cmlx5q3fvdsupd2n6qu"
         },
         "score": [
-          "–",
-          "–"
+          "1",
+          "4"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "78′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "23:00",
+        "time": "16:00",
         "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "TRT 1",
+        "startsAt": "2026-11-29T13:00:00+00:00",
+        "channel": "beIN SPORTS 1",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -47,39 +47,39 @@
           0,
           0
         ],
-        "version": 0
+        "version": 124
       },
       {
-        "id": "130a89e1-eb7c-4b76-9daa-306e908a9599",
-        "slug": "mk-ba623ea9aba307f222941ba4",
+        "id": "5992a605-d104-4905-8b93-661df8fc437a",
+        "slug": "mk-f72bcd3b615dfcc852cd5094",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
         "home": {
-          "id": "147c8284-0c36-4734-b442-648cfafa7a3f",
-          "name": "Sabah",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/evvhmz4bq4dq1v9llaev1j97u"
+          "id": "a2c64388-66cc-445d-a8ba-64dd8c157062",
+          "name": "Brighton & Hove Albion",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/e5p0ehyguld7egzhiedpdnc3w"
         },
         "away": {
-          "id": "7f1f7540-dbbe-482c-bb1f-763b3589870e",
-          "name": "Barcelona",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/agh9ifb2mw3ivjusgedj7c3fe"
+          "id": "8feedecf-c403-4afd-992c-493245bdada2",
+          "name": "Newcastle",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/7vn2i2kd35zuetw6b38gw9jsz"
         },
         "score": [
-          "–",
-          "–"
+          "0",
+          "1"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "31′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:21+00:00",
         "ended": false,
-        "time": "20:45",
+        "time": "17:05",
         "day": "today",
-        "startsAt": "2026-11-25T17:45:00+00:00",
-        "channel": "Tabii Spor",
+        "startsAt": "2026-11-29T14:05:00+00:00",
+        "channel": "beIN SPORTS MAX 2",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -95,39 +95,39 @@
           0,
           0
         ],
-        "version": 0
+        "version": 44
       },
       {
-        "id": "17aedbeb-0692-4957-9638-45233681af58",
-        "slug": "mk-5b119a11b5d1c9e2f9ffd5c3",
+        "id": "6b4c249d-ad76-49c2-b798-1cc4d3932817",
+        "slug": "mk-ec0c2e7dd43d7c0dc8de465f",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
         "home": {
-          "id": "2ddc9bc8-6e71-4e6a-8a75-561a7e54d5e2",
-          "name": "Slavia Prag",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/8kpapuorr6hf0vosnovbreqqd"
+          "id": "55b0b4af-c1a1-46eb-b214-4d86fc348ed9",
+          "name": "Sunderland",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/1r3545b2dzan8yqa80gtmcjch"
         },
         "away": {
-          "id": "112b39df-c351-4ebe-a9bf-438b4e041b4e",
-          "name": "Villarreal",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/74mcjsm72vr3l9pw2i4qfjchj"
+          "id": "71655bbc-1299-494c-87df-14f3431af03f",
+          "name": "Tottenham",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/22doj4sgsocqpxw45h607udje"
         },
         "score": [
-          "–",
-          "–"
+          "0",
+          "0"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "31′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:21+00:00",
         "ended": false,
-        "time": "20:45",
+        "time": "17:05",
         "day": "today",
-        "startsAt": "2026-11-25T17:45:00+00:00",
-        "channel": "Tabii Spor 1",
+        "startsAt": "2026-11-29T14:05:00+00:00",
+        "channel": "beIN SPORTS 3",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -143,39 +143,39 @@
           0,
           0
         ],
-        "version": 0
+        "version": 42
       },
       {
-        "id": "10b9b302-7d1f-4e84-83f8-fcb2e8488e01",
-        "slug": "mk-b952d861adbcebe119876eef",
+        "id": "7a6f32e9-94a0-472d-9215-16a54dcc7e7d",
+        "slug": "mk-971dea0bcdb9ea4b3928241b",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
         "home": {
-          "id": "302d2164-ee96-455d-a5f0-c350852e0415",
-          "name": "Lille",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/be2k34rut1lz79jxenabttqlc"
+          "id": "d45cfd01-c97d-4191-899e-3d0b3ec6fda4",
+          "name": "Crystal Palace",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/1c8m2ko0wxq1asfkuykurdr0y"
         },
         "away": {
-          "id": "3a3abe88-5823-47a2-b51a-c9be6d73cc4e",
-          "name": "Bayern Münih",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/apoawtpvac4zqlancmvw4nk4o"
+          "id": "a2d7c4fd-71c3-433f-a499-12ee2b21216f",
+          "name": "Hull City",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/f0figafm2v9h8ofo6slajj7xf"
         },
         "score": [
-          "–",
-          "–"
+          "0",
+          "0"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "29′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "23:00",
+        "time": "17:05",
         "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor 2",
+        "startsAt": "2026-11-29T14:05:00+00:00",
+        "channel": "beIN SPORTS 5",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -191,39 +191,39 @@
           0,
           0
         ],
-        "version": 0
+        "version": 40
       },
       {
-        "id": "256463a6-2e53-4665-a007-34869dad1198",
-        "slug": "mk-b2b950323ed0f3c078eaf801",
+        "id": "9104968c-7780-47a0-919f-3aafde716f5c",
+        "slug": "mk-c34332a5f985da4cc54306f2",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
         "home": {
-          "id": "96d8927b-6bd0-4353-a782-2a1d5f796038",
-          "name": "Inter",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/a6td5y26yfyyc4nac8m20fm6s"
+          "id": "52f8fd48-460c-48d6-ae3a-e7c5f8959d02",
+          "name": "Fulham",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/hzqh7z0mdl3v7gwete66syxp"
         },
         "away": {
-          "id": "1145bdce-9be8-4b92-b14c-498111451112",
-          "name": "Stuttgart",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/3dwlvz6cl4lcavvrg0y2dycrt"
+          "id": "22d23f9d-2fad-4ed9-9788-ded768b259f1",
+          "name": "Bournemouth",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/1pse9ta7a45pi2w2grjim70ge"
         },
         "score": [
-          "–",
-          "–"
+          "0",
+          "1"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "28′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "23:00",
+        "time": "17:05",
         "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor 1",
+        "startsAt": "2026-11-29T14:05:00+00:00",
+        "channel": "",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -239,39 +239,39 @@
           0,
           0
         ],
-        "version": 0
+        "version": 45
       },
       {
-        "id": "5e7805bc-97d7-4890-8cd9-3ace9137343a",
-        "slug": "mk-e54ccd8ea877a29fa12c6187",
+        "id": "65fb2cc9-6ff3-4ef7-8c32-702144d2f705",
+        "slug": "mk-3320f6bfb81b5b316f798682",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "La Liga",
+        "shortLeague": "La Liga",
+        "country": "İspanya",
         "home": {
-          "id": "df2a454c-23c1-42ff-b526-c34ab6b89c4a",
-          "name": "Atl. Madrid",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/4ku8o6uf87yd8iecdalipo6wd"
+          "id": "4da901a0-5464-484f-a25a-07c2c731c2c2",
+          "name": "Valencia",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/ba5e91hjacvma2sjvixn00pjo"
         },
         "away": {
-          "id": "2afeb588-2011-4578-9193-5725ca53a594",
-          "name": "Viking",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/bsykw9d70ffqe9atosc92n1e9"
+          "id": "c9f90648-75d0-4ee4-bc98-120ff7357cc8",
+          "name": "Osasuna",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/2l0ldgiwsgb8d6y3z0sfgjzyj"
         },
         "score": [
-          "–",
-          "–"
+          "1",
+          "1"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "77′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "23:00",
+        "time": "16:00",
         "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor 5",
+        "startsAt": "2026-11-29T13:00:00+00:00",
+        "channel": "S Sport",
         "stadium": "",
         "homeGoals": "",
         "awayGoals": "",
@@ -287,230 +287,38 @@
           0,
           0
         ],
-        "version": 0
+        "version": 113
       },
       {
-        "id": "707fb235-1394-406e-99f2-ffbe869f7590",
-        "slug": "mk-412d986a6814390a1998fd53",
+        "id": "9ec7eedc-25e9-40ba-b0ae-b221a1d23132",
+        "slug": "mk-9880ade391bc43e00e9fa9df",
         "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
+        "league": "Serie A",
+        "shortLeague": "Serie A",
+        "country": "İtalya",
         "home": {
-          "id": "66976fc9-da5b-4e7a-9fe1-75bccb1808f5",
-          "name": "PSG",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/2b3mar72yy8d6uvat1ka6tn3r"
+          "id": "1753186d-496b-4532-84e0-76d8daf2333c",
+          "name": "Sassuolo",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/6tuibxq39fdryu8ou06wcm0q3"
         },
         "away": {
-          "id": "07283307-601d-41d1-8306-344d46e93dae",
-          "name": "Roma",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/2tk2l9sgktwc9jhzqdd4mpdtb"
+          "id": "f689ec7f-8540-4b2f-8ac9-c29b5bd1d6c6",
+          "name": "Napoli",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/gi0l1habji5hpgar77dl5jqe"
         },
         "score": [
-          "–",
-          "–"
+          "0",
+          "0"
         ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
+        "minute": "34′",
+        "status": "live",
+        "live": true,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "23:00",
+        "time": "17:00",
         "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor",
-        "stadium": "",
-        "homeGoals": "",
-        "awayGoals": "",
-        "possession": [
-          0,
-          0
-        ],
-        "shots": [
-          0,
-          0
-        ],
-        "target": [
-          0,
-          0
-        ],
-        "version": 0
-      },
-      {
-        "id": "90a2ba62-fbb1-4cb2-96fe-ac488a731597",
-        "slug": "mk-2d045deeaa367271f44a7664",
-        "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
-        "home": {
-          "id": "b580c090-8ff1-4997-9c73-388470f2a19e",
-          "name": "Sporting CP",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/7catg5lpivcmpf4xhggh6d8rk"
-        },
-        "away": {
-          "id": "db100c60-fef4-4663-acfc-09ece30bef84",
-          "name": "Manchester United",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/6eqit8ye8aomdsrrq0hk3v7gh"
-        },
-        "score": [
-          "–",
-          "–"
-        ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
-        "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
-        "ended": false,
-        "time": "23:00",
-        "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor 4",
-        "stadium": "",
-        "homeGoals": "",
-        "awayGoals": "",
-        "possession": [
-          0,
-          0
-        ],
-        "shots": [
-          0,
-          0
-        ],
-        "target": [
-          0,
-          0
-        ],
-        "version": 0
-      },
-      {
-        "id": "f4564ce4-371a-4a04-8114-18979314db8f",
-        "slug": "mk-d5f616df3fb805a9af7c4d9d",
-        "sport": "football",
-        "league": "Şampiyonlar Ligi",
-        "shortLeague": "Şampiyonlar Ligi",
-        "country": "Avrupa",
-        "home": {
-          "id": "ee8ff9f0-ebb6-4874-9643-d50e6d901be6",
-          "name": "Club Brugge",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/1oyb7oym5nwzny8vxf03szd2h"
-        },
-        "away": {
-          "id": "ae64bd86-8309-4a67-b968-658102ce7688",
-          "name": "Liverpool",
-          "logoUrl": "https://file.mackolikfeeds.com/teams/c8h9bw1l82s06h77xxrelzhur"
-        },
-        "score": [
-          "–",
-          "–"
-        ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
-        "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
-        "ended": false,
-        "time": "23:00",
-        "day": "today",
-        "startsAt": "2026-11-25T20:00:00+00:00",
-        "channel": "Tabii Spor 3",
-        "stadium": "",
-        "homeGoals": "",
-        "awayGoals": "",
-        "possession": [
-          0,
-          0
-        ],
-        "shots": [
-          0,
-          0
-        ],
-        "target": [
-          0,
-          0
-        ],
-        "version": 0
-      },
-      {
-        "id": "c2aa24b8-f016-46ca-bd3c-a4a696408633",
-        "slug": "mk-db43c345950aeb4f812f4507",
-        "sport": "basketball",
-        "league": "EuroLeague",
-        "shortLeague": "EuroLeague",
-        "country": "Avrupa",
-        "home": {
-          "id": "4e40d475-5125-4abf-b67d-a36405715ef3",
-          "name": "BC Dubai",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_c053bvburhpxq5hynvqnnlclw.png"
-        },
-        "away": {
-          "id": "ffd41292-fd4b-455c-ae31-375b97d9b6ce",
-          "name": "KK Partizan",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_3qagp2hwr9ywx55p3pl90n7qg.png"
-        },
-        "score": [
-          "–",
-          "–"
-        ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
-        "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
-        "ended": false,
-        "time": "19:00",
-        "day": "today",
-        "startsAt": "2026-11-25T16:00:00+00:00",
-        "channel": "S Sport · S Sport Plus",
-        "stadium": "",
-        "homeGoals": "",
-        "awayGoals": "",
-        "possession": [
-          0,
-          0
-        ],
-        "shots": [
-          0,
-          0
-        ],
-        "target": [
-          0,
-          0
-        ],
-        "version": 0
-      },
-      {
-        "id": "a35bb77f-e06d-44e3-bb7c-6b998012d92d",
-        "slug": "mk-aba89381618232954783d964",
-        "sport": "basketball",
-        "league": "EuroLeague",
-        "shortLeague": "EuroLeague",
-        "country": "Avrupa",
-        "home": {
-          "id": "8ae0ee05-3f4e-4b69-9c9a-fc000a05b714",
-          "name": "Olympiakos",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_dpl09q0dsbpkgnwsve17hdl4x.png"
-        },
-        "away": {
-          "id": "45e6a8d4-6516-4899-ad14-f9c51d7975e4",
-          "name": "Hapoel Tel Aviv",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_5icip28xaayeqelvkd18fygf0.png"
-        },
-        "score": [
-          "–",
-          "–"
-        ],
-        "minute": "",
-        "status": "scheduled",
-        "live": false,
-        "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
-        "ended": false,
-        "time": "22:15",
-        "day": "today",
-        "startsAt": "2026-11-25T19:15:00+00:00",
+        "startsAt": "2026-11-29T14:00:00+00:00",
         "channel": "S Sport 2",
         "stadium": "",
         "homeGoals": "",
@@ -527,24 +335,216 @@
           0,
           0
         ],
-        "version": 0
+        "version": 48
       },
       {
-        "id": "a75a3f07-77f0-4e9a-8823-451140f5e06c",
-        "slug": "mk-923e7033f3dc11ed7908eebd",
-        "sport": "basketball",
-        "league": "EuroLeague",
-        "shortLeague": "EuroLeague",
-        "country": "Avrupa",
+        "id": "b1bbfebb-8fcd-4da4-b2a6-cb32bdd2a41a",
+        "slug": "mk-771e701e6dfc47b4852c2d2f",
+        "sport": "football",
+        "league": "Bundesliga",
+        "shortLeague": "Bundesliga",
+        "country": "Almanya",
         "home": {
-          "id": "94d2f11e-9554-4f89-9141-174b7f36c07b",
-          "name": "Baskonia",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_dufh6ttewa7kamkbqtdl4pxjd.png"
+          "id": "3ddc7353-2ea2-44f5-a91c-0f1dbc4d0e68",
+          "name": "Freiburg",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/6k5zscdm9ufw0tguvzyjlp5hq"
         },
         "away": {
-          "id": "fa6875f5-d410-4822-bb69-289a0a9bc0cf",
-          "name": "Anadolu Efes",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_dk1qmybcn1uls9bfgy65e1dug.png"
+          "id": "2d4326ce-35d4-4c86-b6bb-6045da0aa517",
+          "name": "Leipzig",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/9gefq4dz9b2hl8rqrxwrlrzmp"
+        },
+        "score": [
+          "0",
+          "0"
+        ],
+        "minute": "4′",
+        "status": "live",
+        "live": true,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "17:30",
+        "day": "today",
+        "startsAt": "2026-11-29T14:30:00+00:00",
+        "channel": "",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 9
+      },
+      {
+        "id": "28741b3a-bc42-4e85-9b2b-34fb7f616e73",
+        "slug": "mk-d18ba256ea074ba639e55229",
+        "sport": "football",
+        "league": "Ligue 1",
+        "shortLeague": "Ligue 1",
+        "country": "Fransa",
+        "home": {
+          "id": "03113187-c566-43e7-bca4-8fb17798d7ff",
+          "name": "AJ Auxerre",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/9bxav814mkuhueiyivyive82d"
+        },
+        "away": {
+          "id": "770b6428-a52c-40d0-8222-db2f0e8e4392",
+          "name": "Marsilya",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/27xvwccz8kpmqsefjv2b2sc0o"
+        },
+        "score": [
+          "0",
+          "1"
+        ],
+        "minute": "32′",
+        "status": "live",
+        "live": true,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "17:00",
+        "day": "today",
+        "startsAt": "2026-11-29T14:00:00+00:00",
+        "channel": "",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 48
+      },
+      {
+        "id": "45d424eb-23a7-43cf-a29c-07708204dc16",
+        "slug": "mk-40828b750489e37359d70087",
+        "sport": "football",
+        "league": "Trendyol 1. Lig",
+        "shortLeague": "Trendyol 1. Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "16eddd9a-5d86-42bd-a1fd-6ac52cff22d1",
+          "name": "Antalyaspor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/9irsyv431fpuqhqtfq9iwxf2u"
+        },
+        "away": {
+          "id": "b3fb23f3-350d-44dd-9a6b-9fddecab782c",
+          "name": "Fatih Karagümrük",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/c3txoz57mu7w9y1jprvnv2flr"
+        },
+        "score": [
+          "2",
+          "0"
+        ],
+        "minute": "76′",
+        "status": "live",
+        "live": true,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "16:00",
+        "day": "today",
+        "startsAt": "2026-11-29T13:00:00+00:00",
+        "channel": "beIN SPORTS 2 · TRT Spor",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 115
+      },
+      {
+        "id": "eb0990f3-0261-4a43-9028-8ef23e092794",
+        "slug": "mk-5be46ee4a6a5adefcde2121b",
+        "sport": "football",
+        "league": "Trendyol 1. Lig",
+        "shortLeague": "Trendyol 1. Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "b1ea68f2-97ab-48ec-9c23-0e9f46295973",
+          "name": "Boluspor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/5819kl54xjobqldu6vd1akssf"
+        },
+        "away": {
+          "id": "61836fb9-b989-4aef-bea2-6674e2fe9ff5",
+          "name": "Esenler Erokspor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/iiep6s3jjwf609djj19751m2"
+        },
+        "score": [
+          "0",
+          "2"
+        ],
+        "minute": "79′",
+        "status": "live",
+        "live": true,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:21+00:00",
+        "ended": false,
+        "time": "16:00",
+        "day": "today",
+        "startsAt": "2026-11-29T13:00:00+00:00",
+        "channel": "beIN SPORTS MAX 1",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 118
+      },
+      {
+        "id": "39030bad-a892-4341-b957-4710b9554268",
+        "slug": "mk-94b811c35ecd334bd056a5cf",
+        "sport": "football",
+        "league": "Trendyol Süper Lig",
+        "shortLeague": "Trendyol Süper Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "6dc5a05b-baa0-418d-aef9-ada02028c0db",
+          "name": "Fenerbahçe",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/8lroq0cbhdxj8124qtxwrhvmm"
+        },
+        "away": {
+          "id": "416402f3-70bb-49e9-a09d-fecacfdd01c1",
+          "name": "Erzurumspor FK",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/ea2gyhkv6vwmxbxevdb4u3796"
         },
         "score": [
           "–",
@@ -554,11 +554,107 @@
         "status": "scheduled",
         "live": false,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "22:30",
+        "time": "19:00",
         "day": "today",
-        "startsAt": "2026-11-25T19:30:00+00:00",
+        "startsAt": "2026-11-29T16:00:00+00:00",
+        "channel": "beIN SPORTS 1",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "330977e4-d39e-48e7-8fc2-acf8c4d1f6e8",
+        "slug": "mk-a7e75ded6424254836a6c39c",
+        "sport": "football",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
+        "home": {
+          "id": "e110c922-3ffb-43c0-8ecf-eca08da6f253",
+          "name": "Arsenal",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/4dsgumo7d4zupm2ugsvm4zm4d"
+        },
+        "away": {
+          "id": "2e863b90-c00b-468a-9c30-32b92cc0039a",
+          "name": "Man. City",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/a3nyxabgsqlnqfkeg41m6tnpp"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "19:30",
+        "day": "today",
+        "startsAt": "2026-11-29T16:30:00+00:00",
+        "channel": "beIN SPORTS 3",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "c44c8b47-b8a5-45a5-ade3-3f4acabf795c",
+        "slug": "mk-ef3af8b4c01b7e0ea87e96cd",
+        "sport": "football",
+        "league": "La Liga",
+        "shortLeague": "La Liga",
+        "country": "İspanya",
+        "home": {
+          "id": "59290e6e-2f6b-46f1-a875-468e0f9abb0d",
+          "name": "Deportivo",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/1r541mega6d838hi0p44sv0h2"
+        },
+        "away": {
+          "id": "7f1f7540-dbbe-482c-bb1f-763b3589870e",
+          "name": "Barcelona",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/agh9ifb2mw3ivjusgedj7c3fe"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "18:15",
+        "day": "today",
+        "startsAt": "2026-11-29T15:15:00+00:00",
         "channel": "S Sport",
         "stadium": "",
         "homeGoals": "",
@@ -578,21 +674,21 @@
         "version": 0
       },
       {
-        "id": "d416e81e-2478-479f-ab48-8914154fc730",
-        "slug": "mk-d211deb3d953216c448388c5",
-        "sport": "basketball",
-        "league": "EuroLeague",
-        "shortLeague": "EuroLeague",
-        "country": "Avrupa",
+        "id": "08733b04-5cc2-41fe-8d45-6e3ecd76cd8c",
+        "slug": "mk-5b3d5559b1c389e1392079b9",
+        "sport": "football",
+        "league": "La Liga",
+        "shortLeague": "La Liga",
+        "country": "İspanya",
         "home": {
-          "id": "a69e1dac-b66d-4dc2-8605-956ae22d926f",
-          "name": "Real Madrid Baloncesto",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_1h4vevagbjz0aurins8ra820x.png"
+          "id": "07435f8b-284d-4dcd-851f-9599ffa692c1",
+          "name": "Celta Vigo",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/6f27yvbqcngegwsg2ozxxdj4"
         },
         "away": {
-          "id": "10e13be8-3a6f-4060-989f-1ec028d3bc38",
-          "name": "Zalgiris Kaunas",
-          "logoUrl": "https://secure.cache.images.core.optasports.com/basketball/teams/30x30/uuid_i6ecxnytq090427g9u5cvtyw.png"
+          "id": "112b39df-c351-4ebe-a9bf-438b4e041b4e",
+          "name": "Villarreal",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/74mcjsm72vr3l9pw2i4qfjchj"
         },
         "score": [
           "–",
@@ -602,11 +698,11 @@
         "status": "scheduled",
         "live": false,
         "stale": false,
-        "dataUpdatedAt": "2026-11-25T08:17:54+00:00",
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
         "ended": false,
-        "time": "22:45",
+        "time": "20:30",
         "day": "today",
-        "startsAt": "2026-11-25T19:45:00+00:00",
+        "startsAt": "2026-11-29T17:30:00+00:00",
         "channel": "",
         "stadium": "",
         "homeGoals": "",
@@ -624,6 +720,582 @@
           0
         ],
         "version": 0
+      },
+      {
+        "id": "77038853-7aae-4c05-870a-46410a513fe0",
+        "slug": "mk-db9b6945076ac36d5050d45e",
+        "sport": "football",
+        "league": "La Liga",
+        "shortLeague": "La Liga",
+        "country": "İspanya",
+        "home": {
+          "id": "1f827e37-adb5-457d-882e-72780edcc145",
+          "name": "R. Sociedad",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/63f5h8t5e9qm1fqmvfkb23ghh"
+        },
+        "away": {
+          "id": "d9072f16-8231-4856-b84f-7d954957e065",
+          "name": "Sevilla",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/10eyb18v5puw4ez03ocaug09m"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "23:00",
+        "day": "today",
+        "startsAt": "2026-11-29T20:00:00+00:00",
+        "channel": "S Sport",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "9cf66f0b-f3b8-47cd-a700-80c8262ad6c3",
+        "slug": "mk-150035ca9b9c5bcdd551e5ed",
+        "sport": "football",
+        "league": "Serie A",
+        "shortLeague": "Serie A",
+        "country": "İtalya",
+        "home": {
+          "id": "07283307-601d-41d1-8306-344d46e93dae",
+          "name": "Roma",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/2tk2l9sgktwc9jhzqdd4mpdtb"
+        },
+        "away": {
+          "id": "0d9d6ff3-e83f-4881-9b23-456f2fbeb710",
+          "name": "Monza",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/67z1gqyiuzpmmb15q5fy7ntc4"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "20:00",
+        "day": "today",
+        "startsAt": "2026-11-29T17:00:00+00:00",
+        "channel": "",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "f266753c-86d6-4468-a692-d793c305751c",
+        "slug": "mk-150696f0f95d0b8693a02314",
+        "sport": "football",
+        "league": "Serie A",
+        "shortLeague": "Serie A",
+        "country": "İtalya",
+        "home": {
+          "id": "9dcdcc94-7ed9-414c-abcc-4220ab6c456c",
+          "name": "Como",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/6uzfw7ahyxg4wrrfxo5u7qt0n"
+        },
+        "away": {
+          "id": "32c07f6b-77a0-4cf0-98d7-cf335b9e12f4",
+          "name": "Juventus",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/43ndmpjhglkozrnrs0ssw8eqf"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "22:45",
+        "day": "today",
+        "startsAt": "2026-11-29T19:45:00+00:00",
+        "channel": "S Sport 2",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "acd5f386-f847-4e9f-95fd-22c97e92768a",
+        "slug": "mk-369dcd60182c3867b6ad43b1",
+        "sport": "football",
+        "league": "Bundesliga",
+        "shortLeague": "Bundesliga",
+        "country": "Almanya",
+        "home": {
+          "id": "857e2e79-d29a-46b2-8cf5-18bc9af38bd8",
+          "name": "Hoffenheim",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/4l9mrqzmajz5crzlz50mtbt6x"
+        },
+        "away": {
+          "id": "015e8314-905c-41c5-8296-212c6346f735",
+          "name": "Augsburg",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/ex3psl8e3ajeypwjy4xfltpx6"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "19:30",
+        "day": "today",
+        "startsAt": "2026-11-29T16:30:00+00:00",
+        "channel": "",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "17ceba3f-3812-427f-88f6-80fd1fd2fa07",
+        "slug": "mk-182769ab97d2e4de5ded8365",
+        "sport": "football",
+        "league": "Bundesliga",
+        "shortLeague": "Bundesliga",
+        "country": "Almanya",
+        "home": {
+          "id": "1831db80-a06c-4f37-801e-fb3b28ad9898",
+          "name": "B. Dortmund",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/dt4pinj0vw0t0cvz7za6mhmzy"
+        },
+        "away": {
+          "id": "2a0279fb-8687-48e5-9c5d-817e30b7545c",
+          "name": "B. Leverkusen",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/7ad69ngbpjuyzv96drf8d9sn2"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "21:30",
+        "day": "today",
+        "startsAt": "2026-11-29T18:30:00+00:00",
+        "channel": "",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "fc304976-c1f0-443b-b8d1-cdfe4de5e1a0",
+        "slug": "mk-253182afa0ad5f73f253c690",
+        "sport": "football",
+        "league": "Ligue 1",
+        "shortLeague": "Ligue 1",
+        "country": "Fransa",
+        "home": {
+          "id": "975f3bbf-c2c4-4b29-9986-b93a9d548929",
+          "name": "Toulouse",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/4aghw9tyi8ba3ju1ne83gmf9w"
+        },
+        "away": {
+          "id": "99a2ada5-3713-4a2a-925c-5627bdc16ca4",
+          "name": "Rennes",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/z1wbqtd0fz5t5eezjvrbld3h"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "19:15",
+        "day": "today",
+        "startsAt": "2026-11-29T16:15:00+00:00",
+        "channel": "beIN SPORTS 5",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "206e93d0-d162-4f72-bab1-d8043c4e4d43",
+        "slug": "mk-72fbd32208b79f829965706b",
+        "sport": "football",
+        "league": "Ligue 1",
+        "shortLeague": "Ligue 1",
+        "country": "Fransa",
+        "home": {
+          "id": "8b17179d-6f5b-46a8-8626-ea46b65df54e",
+          "name": "Lyon",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/121le8unjfzug3iu9pgkqa1c7"
+        },
+        "away": {
+          "id": "bf7ef6ac-bd78-459d-b341-4373834c14ac",
+          "name": "Monaco",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/4t4hod56fsj7utpjdor8so5q6"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "22:45",
+        "day": "today",
+        "startsAt": "2026-11-29T19:45:00+00:00",
+        "channel": "beIN SPORTS 3",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "24798ebe-adc4-4943-bf1c-0e3390c70d56",
+        "slug": "mk-7c2609b32da7a078d284d6a4",
+        "sport": "football",
+        "league": "Trendyol 1. Lig",
+        "shortLeague": "Trendyol 1. Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "23ea5587-952e-44fb-9014-901757cb397a",
+          "name": "Keçiörengücü",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/v61524b090j2y3qskkjgzveq"
+        },
+        "away": {
+          "id": "28158882-6e1f-4693-a3ea-a92349cf8fcd",
+          "name": "Kayserispor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/c8ns6z3u8kxldv1zh1evu10rv"
+        },
+        "score": [
+          "–",
+          "–"
+        ],
+        "minute": "",
+        "status": "scheduled",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": false,
+        "time": "19:00",
+        "day": "today",
+        "startsAt": "2026-11-29T16:00:00+00:00",
+        "channel": "beIN SPORTS 2 · TRT Spor",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 0
+      },
+      {
+        "id": "281d346e-2466-413e-b513-ed9962102961",
+        "slug": "mk-0dea9c787fcda8db4bf9b79a",
+        "sport": "football",
+        "league": "Trendyol Süper Lig",
+        "shortLeague": "Trendyol Süper Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "491d10d6-5b00-4e9f-9c69-cfcd83fee16c",
+          "name": "Çorum FK",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/eg0cqg1u8zz85ma9nzk0cijv"
+        },
+        "away": {
+          "id": "614cc953-6948-4c94-9982-99b1517587ab",
+          "name": "Kocaelispor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/b703zecenioz21dnj3p63v3f7"
+        },
+        "score": [
+          "0",
+          "1"
+        ],
+        "minute": "MS",
+        "status": "finished",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": true,
+        "time": "13:30",
+        "day": "today",
+        "startsAt": "2026-11-29T10:30:00+00:00",
+        "channel": "beIN SPORTS 1",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 141
+      },
+      {
+        "id": "9d33e982-bffc-4a43-9456-9b3c5769a6f9",
+        "slug": "mk-3ba063b8dc7688cb67517822",
+        "sport": "football",
+        "league": "Premier League",
+        "shortLeague": "Premier League",
+        "country": "İngiltere",
+        "home": {
+          "id": "d397f569-51b1-4f05-92a8-6c5d42fb97b4",
+          "name": "Everton",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/ehd2iemqmschhj2ec0vayztzz"
+        },
+        "away": {
+          "id": "ae64bd86-8309-4a67-b968-658102ce7688",
+          "name": "Liverpool",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/c8h9bw1l82s06h77xxrelzhur"
+        },
+        "score": [
+          "1",
+          "1"
+        ],
+        "minute": "MS",
+        "status": "finished",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": true,
+        "time": "15:00",
+        "day": "today",
+        "startsAt": "2026-11-29T12:00:00+00:00",
+        "channel": "beIN SPORTS 3",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 139
+      },
+      {
+        "id": "aa262733-7c17-45b8-a913-ef2a02623b1a",
+        "slug": "mk-ae7cff0888fdaea3d471c6cd",
+        "sport": "football",
+        "league": "Serie A",
+        "shortLeague": "Serie A",
+        "country": "İtalya",
+        "home": {
+          "id": "6e637e86-1022-410f-b08e-3dd56338db68",
+          "name": "Udinese",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/dxq76zcvnokq07cszdx0i6kve"
+        },
+        "away": {
+          "id": "41d92988-2035-49f8-a763-0cb6bd7994e6",
+          "name": "Fiorentina",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/4raiad4l2j5lkfaz92pk4osb"
+        },
+        "score": [
+          "1",
+          "0"
+        ],
+        "minute": "MS",
+        "status": "finished",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": true,
+        "time": "14:30",
+        "day": "today",
+        "startsAt": "2026-11-29T11:30:00+00:00",
+        "channel": "S Sport 2",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 144
+      },
+      {
+        "id": "f6bed59f-8f93-44c1-b43f-c3fde3744590",
+        "slug": "mk-0e877143513f036fdda2eb89",
+        "sport": "football",
+        "league": "Trendyol 1. Lig",
+        "shortLeague": "Trendyol 1. Lig",
+        "country": "Türkiye",
+        "home": {
+          "id": "1d5b8663-1892-4b92-8799-d618a9e77106",
+          "name": "Pendikspor",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/9badgd05ykw5xo8tm6zci5aeu"
+        },
+        "away": {
+          "id": "d11680f6-41ec-4c1b-87cd-5da4e1dae9e5",
+          "name": "Iğdır FK",
+          "logoUrl": "https://file.mackolikfeeds.com/teams/oixiuu0oh03xkgfdrnpnv1uc"
+        },
+        "score": [
+          "3",
+          "0"
+        ],
+        "minute": "MS",
+        "status": "finished",
+        "live": false,
+        "stale": false,
+        "dataUpdatedAt": "2026-11-29T14:35:20+00:00",
+        "ended": true,
+        "time": "13:30",
+        "day": "today",
+        "startsAt": "2026-11-29T10:30:00+00:00",
+        "channel": "beIN SPORTS 2 · TRT Spor",
+        "stadium": "",
+        "homeGoals": "",
+        "awayGoals": "",
+        "possession": [
+          0,
+          0
+        ],
+        "shots": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          0
+        ],
+        "version": 145
       }
     ],
     "channels": [
@@ -704,6 +1376,18 @@
         "sport": "football",
         "sports": [
           "football"
+        ]
+      },
+      {
+        "id": "ba551862-9a99-43a5-9fe2-ceb8b2b9c5c1",
+        "name": "beIN SPORTS 5",
+        "slug": "player-b5",
+        "logoUrl": "/assets/bein-sports.svg",
+        "description": "Canlı TV · HD",
+        "sport": "football",
+        "sports": [
+          "football",
+          "basketball"
         ]
       },
       {
